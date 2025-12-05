@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的高中回憶錄 - [張亦東]</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+<body>
+
+    <header>
+        <nav class="container nav-bar">
+            <div class="site-logo">我的高中回憶錄</div>
+            <ul>
+                <li><a href="#about">關於我</a></li>
+                <li><a href="#portfolio">精彩瞬間</a></li>
+                <li><a href="#contact">聯繫我</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section container">
+        <div class="hero-content">
+            <h1>我的高中的精彩與成長</h1>
+            <p class="tagline">探索我的閱讀、成長與多面性。</p>
+            <a href="#portfolio" class="cta-button">查看專案</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section container">
+        <h2 class="section-title">關於我的高中時光</h2>
+        <div class="card about-card">
+            <div class="profile-image">
+                <img src="螢幕擷取畫面 2024-04-26 105523.jpg" alt="個人頭像">
+            </div>
+            <div class="bio-text">
+                <p class="bio-name">我叫 [張亦東] 🧑‍🎓</p>
+                <p>我在 [桃園高中] 度過了充實且令人難忘的三年。從高一的青澀，到高三的目標明確，我累積了許多寶貴的經驗，並堅定了邁向 [台科營建系] 的意願。</p>
+                <p class="quote">我的座右銘是：「**知識即力量，行動創造價值。**」</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section container">
+        <h2 class="section-title">我的精彩瞬間與成就</h2>
+        <div class="portfolio-grid">
+            <div class="project-card card">
+                <span class="material-icons">groups</span>
+                <h3>[瘋音社]</h3>
+                <p>擔任 [教學長]，成功舉辦 [大型成發表演]，展現了我的領導與團隊協作能力。</p>
+            </div>
+            <div class="project-card card">
+                <span class="material-icons">science</span>
+                <h3>[學術競賽/專題]</h3>
+                <p>在 [物理] 競賽中獲得 [第四名]，證明了在特定學術領域的深入學習與研究能力。</p>
+            </div>
+            <div class="project-card card">
+                <span class="material-icons">school</span>
+                <h3>[運動會]</h3>
+                <p>這段時間記錄了我們班在 [運動會] 中團結合作的時刻，充滿了美好的回憶。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section container">
+        <h2 class="section-title">與我聯繫</h2>
+        <form id="contact-form" class="card contact-form-card">
+            <div class="form-group">
+                <label for="name">姓名:</label>
+                <input type="text" id="name" name="name" placeholder="請輸入您的名字" required>
+            </div>
+            <div class="form-group">
+                <label for="email">電子郵件:</label>
+                <input type="email" id="email" name="email" placeholder="請輸入電子郵件" required>
+            </div>
+            <div class="form-group">
+                <label for="message">訊息內容:</label>
+                <textarea id="message" name="message" rows="5" placeholder="請輸入您想告訴我的訊息" required></textarea>
+            </div>
+            <button type="submit" class="cta-button submit-button">送出訊息</button>
+            <p id="form-message" class="hidden success-message"></p>
+        </form>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 我的高中回憶錄. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
